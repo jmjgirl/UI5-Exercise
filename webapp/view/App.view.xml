@@ -1,0 +1,15 @@
+<mvc:View controllerName = "com.training.exercise3.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+
+    <Shell>
+        <App>
+            <pages>
+                <mvc:XMLView viewName="com.training.exercise3.view.Overview"/>
+            </pages>
+        </App>
+    </Shell>
+
+    <!-- <Text text = "Hello World From View"/> -->
+</mvc:View>

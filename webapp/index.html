@@ -9,8 +9,28 @@
             height: 100%;
         }
     </style>
+    <title>
+        Exercise Application
+    </title>
+    <script
+        id="sap-ui-bootstrap"
+        src="resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_fiori_3"
+        data-sap-ui-compatVersion="edge"
+        data-sap-ui-async="true"
+        data-sap-ui-onInit="module:sap/ui/core/ComponentSupport" 
+        data-sap-ui-resourceroots='{
+            "com.training.exercise3": "./"
+            }'
+    >
+    </script>
 </head>
-<body>
-    
+<body class="sapUiBody" id="content">
+    <div
+        data-sap-ui-component
+        data-id="container"
+        data-name="com.training.exercise3"
+        data-settings='{"id" : "com.training.exercise3"}'>
+    </div>
 </body>
 </html>

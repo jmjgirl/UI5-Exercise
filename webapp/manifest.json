@@ -1,7 +1,7 @@
 {
     "_version": "1.28.0",
     "sap.app": {
-        "id": "<...>",
+        "id": "com.training.exercise3",
         "type": "application",
         "i18n": "i18n/i18n.properties",
         "applicationVersion": {
@@ -59,7 +59,7 @@
             }
         },
         "contentDensities": {
-            "compact": false,
+            "compact": true,
             "cozy": true
         },
         "models": {
@@ -69,8 +69,8 @@
                     "bundleName": "<...>"
                 }
             },
-            "ODataModel": {
-                "dataSource": "<...>",
+            "": {
+                "dataSource": "mainService",
                 "settings": {
                     "synchronizationMode": "None",
                     "operationMode": "Server",
@@ -99,7 +99,7 @@
             "targets": {}
         },
         "rootView": {
-            "viewName": "<...>",
+            "viewName": "com.training.exercise3.view.App",
             "type": "XML",
             "async": true,
             "id": "App"
